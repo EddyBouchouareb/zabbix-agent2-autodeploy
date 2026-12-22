@@ -1,0 +1,10 @@
+# Local configuration: it describes your network, never commit it
+config/config.psd1
+
+# Agent installers: download them from https://cdn.zabbix.com
+*.msi
+
+# Logs, test results and local server lists
+*.log
+testResults.xml
+servers.txt
